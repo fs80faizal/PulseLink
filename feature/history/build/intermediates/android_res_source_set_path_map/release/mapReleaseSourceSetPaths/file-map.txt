@@ -1,0 +1,9 @@
+com.pulselink.history-pngs-0 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/generated/res/pngs/release
+com.pulselink.history-updated_navigation_xml-1 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/generated/updated_navigation_xml/release
+com.pulselink.history-mergeReleaseResources-2 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.pulselink.history-mergeReleaseResources-3 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.pulselink.history-release-4 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/intermediates/merged_res/release/mergeReleaseResources
+com.pulselink.history-release-5 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/build/intermediates/packaged_res/release/packageReleaseResources
+com.pulselink.history-main-6 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/src/main/res
+com.pulselink.history-release-7 /Users/apple/AndroidStudioProjects/MyApplication/feature/history/src/release/res
+gradleHome-0 /Users/apple/.gradle

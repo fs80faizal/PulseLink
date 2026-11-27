@@ -1,0 +1,2 @@
+11-23 14:46:24.209 11665 11679 I TestRunner: started: migrationFromVersionTwoKeepsRowsAndAddsReceipts(com.pulselink.database.PulseLinkDatabaseTest)
+11-23 14:46:24.255 11665 11679 I TestRunner: finished: migrationFromVersionTwoKeepsRowsAndAddsReceipts(com.pulselink.database.PulseLinkDatabaseTest)

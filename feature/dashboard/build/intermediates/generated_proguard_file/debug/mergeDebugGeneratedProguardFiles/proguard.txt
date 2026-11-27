@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.pulselink.dashboard.DashboardViewModel
+-keep,allowobfuscation,allowshrinking class com.pulselink.dashboard.DashboardViewModel

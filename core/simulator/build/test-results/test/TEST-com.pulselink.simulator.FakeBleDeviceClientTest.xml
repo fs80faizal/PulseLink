@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulselink.simulator.FakeBleDeviceClientTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-23T09:26:02.960Z" hostname="Apples-MacBook-Air.local" time="0.027">
+  <properties/>
+  <testcase name="generatorAndBackoffAreBounded" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="failureThenSuccessAndUnknownDeviceReplaceSession" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.008"/>
+  <testcase name="settingsApplyToNextSessionAndTimeoutCanBeForced" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="unexpectedScenarioErrorBecomesFailureAndCloseIsTerminal" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.001"/>
+  <testcase name="oneSessionBroadcastsSameReadingsToMultipleSubscribersAndDrainsBattery" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.004"/>
+  <testcase name="replacingConnectionPreventsOldJobFromPublishing" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="timeoutRetriesWithCappedBackoffAndStops" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.001"/>
+  <testcase name="cancellingReplacementWhileLoadingSettingsKeepsCurrentSession" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="disconnectCancelsSessionAndLinkLossReconnects" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="scanIsDelayedAndCancellationIsIndependent" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.002"/>
+  <testcase name="pauseManualReadingResumeAndLiveBattery" classname="com.pulselink.simulator.FakeBleDeviceClientTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

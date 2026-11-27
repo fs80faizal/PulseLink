@@ -1,0 +1,9 @@
+com.pulselink.designsystem-pngs-0 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/generated/res/pngs/release
+com.pulselink.designsystem-updated_navigation_xml-1 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/generated/updated_navigation_xml/release
+com.pulselink.designsystem-mergeReleaseResources-2 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.pulselink.designsystem-mergeReleaseResources-3 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.pulselink.designsystem-release-4 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/intermediates/merged_res/release/mergeReleaseResources
+com.pulselink.designsystem-release-5 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/build/intermediates/packaged_res/release/packageReleaseResources
+com.pulselink.designsystem-main-6 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/src/main/res
+com.pulselink.designsystem-release-7 /Users/apple/AndroidStudioProjects/MyApplication/core/designsystem/src/release/res
+gradleHome-0 /Users/apple/.gradle

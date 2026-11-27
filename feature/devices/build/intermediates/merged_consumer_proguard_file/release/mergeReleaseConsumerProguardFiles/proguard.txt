@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.pulselink.devices.DevicesViewModel
+-keep,allowobfuscation,allowshrinking class com.pulselink.devices.DevicesViewModel

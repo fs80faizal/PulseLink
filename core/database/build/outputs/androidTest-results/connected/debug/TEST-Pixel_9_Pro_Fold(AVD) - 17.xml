@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="4" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-23T09:16:24" hostname="localhost">
+  <testsuite name="com.pulselink.database.PulseLinkDatabaseTest" tests="4" failures="0" errors="0" skipped="0" time="0.191" timestamp="2026-11-23T09:16:24" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="roomFlowEmitsAfterInsert" classname="com.pulselink.database.PulseLinkDatabaseTest" time="0.065" />
+    <testcase name="migrationAddsSyncFlagAndPreservesData" classname="com.pulselink.database.PulseLinkDatabaseTest" time="0.061" />
+    <testcase name="migrationFromVersionTwoKeepsRowsAndAddsReceipts" classname="com.pulselink.database.PulseLinkDatabaseTest" time="0.045" />
+    <testcase name="insertQueryFilterStatisticsAndDelete" classname="com.pulselink.database.PulseLinkDatabaseTest" time="0.020" />
+  </testsuite>
+</testsuites>

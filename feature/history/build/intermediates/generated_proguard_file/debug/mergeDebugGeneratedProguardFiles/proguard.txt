@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.pulselink.history.HistoryViewModel
+-keep,allowobfuscation,allowshrinking class com.pulselink.history.HistoryViewModel

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulselink.data.LiveMonitoringRepositoryTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T08:13:09.123Z" hostname="Apples-MacBook-Air.local" time="0.065">
+  <properties/>
+  <testcase name="readingsAreCollectedOnceAndBoundedNewestFirst" classname="com.pulselink.data.LiveMonitoringRepositoryTest" time="0.064"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

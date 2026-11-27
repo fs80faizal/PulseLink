@@ -1,0 +1,5 @@
+com.pulselink.datastore.test.datastore-updated_navigation_xml-0 /Users/apple/AndroidStudioProjects/MyApplication/core/datastore/build/generated/updated_navigation_xml/debugAndroidTest
+com.pulselink.datastore.test.datastore-packageDebugAndroidTestResources-1 /Users/apple/AndroidStudioProjects/MyApplication/core/datastore/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/merged.dir
+com.pulselink.datastore.test.datastore-packageDebugAndroidTestResources-2 /Users/apple/AndroidStudioProjects/MyApplication/core/datastore/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/stripped.dir
+com.pulselink.datastore.test.datastore-debugAndroidTest-3 /Users/apple/AndroidStudioProjects/MyApplication/core/datastore/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
+gradleHome-0 /Users/apple/.gradle

@@ -1,0 +1,2 @@
+11-23 14:46:24.257 11665 11679 I TestRunner: started: insertQueryFilterStatisticsAndDelete(com.pulselink.database.PulseLinkDatabaseTest)
+11-23 14:46:24.278 11665 11679 I TestRunner: finished: insertQueryFilterStatisticsAndDelete(com.pulselink.database.PulseLinkDatabaseTest)

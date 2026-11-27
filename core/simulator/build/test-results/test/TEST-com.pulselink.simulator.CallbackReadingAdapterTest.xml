@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulselink.simulator.CallbackReadingAdapterTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T09:26:02.954Z" hostname="Apples-MacBook-Air.local" time="0.005">
+  <properties/>
+  <testcase name="cancellationUnregistersAndErrorPropagates" classname="com.pulselink.simulator.CallbackReadingAdapterTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

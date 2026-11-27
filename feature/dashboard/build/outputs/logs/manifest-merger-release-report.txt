@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml:2:13-83
+INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml:2:13-83
+	package
+		INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml
+	xmlns:android
+		ADDED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml:2:23-81
+uses-sdk
+INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml reason: use-sdk injection requested
+INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml
+INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml
+	android:targetSdkVersion
+		INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml
+	android:minSdkVersion
+		INJECTED from /Users/apple/AndroidStudioProjects/MyApplication/feature/dashboard/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest6425317200173834139.xml

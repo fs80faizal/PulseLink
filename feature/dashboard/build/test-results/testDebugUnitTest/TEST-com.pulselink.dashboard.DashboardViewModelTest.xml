@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulselink.dashboard.DashboardViewModelTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T09:16:05.566Z" hostname="Apples-MacBook-Air.local" time="0.163">
+  <properties/>
+  <testcase name="showsConnectedDeviceReadingsAndForwardsCommands" classname="com.pulselink.dashboard.DashboardViewModelTest" time="0.157"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
